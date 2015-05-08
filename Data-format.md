@@ -1,5 +1,30 @@
 # Data format
 
+## Language tags
+
+Columns named `language_tag` contain an ISO-639-3 (three letter) language tag.
+All tags defined in the most recent version of the ISO-639-3 standard are
+valid. See SIL's [ISO-639-3 code table](http://www.sil.org/iso639-3/codes.asp)
+for a list.
+
+## Part of speech and morphology
+
+The `part_of_speech_tag` is a two-character positional tag whose first
+character is the `major` part of speech and second character is the `minor`
+part of speech. Valid part-of-speech tags are defined in the configuration file
+`config/tagsets/parts_of_speech.yml`.
+
+The `morphology_tag` is a positional tag with 10 characters. Valid morphology
+tags are defined in the configuration file `config/tagsets/morphology.yml`.
+
+### The `inflection` field
+
+The `inflection` field indicates whether the annotated token is morphologically
+inflected or uninflected. The field is part of the morphology of each token
+rather than associated with the lemma assigned to the token to allow for
+sporadic lack of inflection of lemmata that otherwise usually appear with
+inflection.
+
 ## Presentation text
 
 Presentation text is textual material that should be presented when a token,
@@ -59,9 +84,18 @@ the relevant columns:
   3. Replace any sequence of whitespace with a single space character (ASCII 13).
   4. Remove any whitespace from the beginning and end of the string.
 
-## Splitting and merging tokens
+## References to external data
 
-### Effect on `foreign_ids`
+The column `foreign_ids` in the `sentences`, `tokens` and `lemmata` tables are
+intended for storing user-defined references to external data of any kind.
+
+The application does not enforce any particular format for the contents of
+these columns, but the recommended format is a comma-separated string of
+`key=value` pairs, e.g.
+
+    source_segment_id=T567,witness=CA
+
+### Effect of splitting and merging tokens
 
 When a token is split, the original value of `foreign_ids` is parenthesised and `_1` is appended to the result and used as the new value for the first token. Similarly, `_2` is appended and used as the new value for the second token. Example:
 
