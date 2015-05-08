@@ -1,6 +1,6 @@
 # proiel-webapp
 
-<img src="http://foni.uio.no:3000/assets/logo-4f147693b806d0b86fdcd34050ad22ec.png" alt="PROIEL logo" />
+[[images/logo.png]]
 
 ***proiel-webapp*** is a web-based tool for creating treebanks based on dependency grammar.
 
