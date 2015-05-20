@@ -1,5 +1,3 @@
-# Data format
-
 ## Language tags
 
 Columns named `language_tag` contain an ISO-639-3 (three letter) language tag.
