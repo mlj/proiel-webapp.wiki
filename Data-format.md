@@ -1,3 +1,43 @@
+**NOTE: This document is still *very* incomplete**
+
+## The core attributes for tokens
+
+In the following, an attribute that may be NULL can have the value `NULL` in the SQL database, have an empty value in the XML representation or be absent altogether from the XML representation.
+
+All tokens must have all the following attributes, which may never be NULL:
+
+    Attribute                     | Description
+    ---------                     | -----------
+    `id`                          | A unique ID for the token
+    `sentence_id`                 | The sentence that the token belongs to
+    `token_number`                | The position of the token in the linear string
+
+The pair `(sentence_id, token_number)` must be unique.
+
+Any tokens can have any of the following attributes, which may be NULL:
+
+    Attribute                       | Description
+    ---------                       | -----------
+    `citation_part`                 |
+    `information_status_tag`        |
+    `antecedent_id`                 |
+    `contrast_group`                |
+    `token_alignment_id`            |
+    `automatic_token_alignment`     |
+    `dependency_alignment_id`       |
+    `source_morphology_tag`         | (deprecated)
+    `source_lemma`                  | (deprecated)
+    `created_at`                    |
+    `updated_at`                    |
+    `lemma_id`                      |
+    `morphology_tag`                |
+    `head_id`                       |
+    `relation_tag`                  |
+
+If `form` is NULL, `empty_token_sort` may not be NULL, while `presentation_before`, `presentation_after` and `foreign_ids` must be NULL.
+
+If `form` is not NULL, `empty_token_sort`must be NULL.
+
 ## Language tags
 
 Columns named `language_tag` contain an ISO-639-3 (three letter) language tag.
