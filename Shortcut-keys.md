@@ -1,5 +1,3 @@
-# Short-cut keys
-
 Using access keys you can quickly navigate directly to a specific page
 or part of a page using the keyboard. In most browsers you will have
 to hold down the <abbr title="Control">Ctrl</abbr> and
