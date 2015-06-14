@@ -10,35 +10,6 @@ A list of all the maintenance tasks can be obtained by running the command `rake
 
 A number of these tasks are explained in more detail below.
 
-`proiel:text:export`
---------------------
-
-This task exports texts and annotation to a number of different formats.
-
-The source to export is identified using the variable `ID`, which should
-correspond to the numeric ID of the source in the database. If no `ID` is given,
-all sources will be exported.
-
-The variable `FORMAT` is used to select the export format. By default, the
-PROIEL XML format is used. Other alternatives are `tigerxml` and
-`tiger2`.
-
-`MODE` is by default `all`, which will export all available data. Alternatively, the
-setting `reviewed` will only export sentences that have been reviewed.
-
-The variable `DIRECTORY` overrides the export directory. By default, the
-path given by `config.export_file_path` is used. The file name is generated from
-the `citation-part` column of the source or the `id` column if no
-`citation_part` has been set.
-
-PROIEL XML is automatically validated. The schema file used for validation is
-found in the path given by `config.schema_file_path`.
-
-If you wish to validate a PROIEL XML file manually, you can use the tool
-`xmllint`, e.g.
-
-    xmllint --nonet --noout --path public/exports/ --schema public/exports/text.xsd mytext.xml
-
 `proiel:morphology:reassign`
 ----------------------------
 
@@ -139,20 +110,6 @@ Example:
     Lemma,2256,animacy,+
     ...
     $ rake proiel:semantic_tags:import FILE=tags.csv
-
-
-`proiel:text:import`
---------------------
-
-This task is used to import _new_ base texts. The import will create a new
-source object in the database. If one already exists, an exception will be
-raised.
-
-Example:
-
-```shell
-rake proiel:text:import FILE=wulfila-gothicnt.xml
-```
 
 `proiel:inflections:import`
 ---------------------------
