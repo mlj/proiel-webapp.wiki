@@ -1,4 +1,4 @@
-**These instructions refer to version 1.5.0 or above of the application**
+**These instructions refer to version 1.6.0 or above of the application**
 
 # Importing text
 
