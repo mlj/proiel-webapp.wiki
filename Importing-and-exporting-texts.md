@@ -28,6 +28,15 @@ If the XML file already contains ID attributes for sentences, tokens and other o
 bundle exec rake proiel:text:import FILE=new_text.xml ID_MAP_FILE=new_text.csv
 ```
 
+The ID mapping file is a CSV file with the object type in the first column, the ID in the XML file in the second column and the new, generated ID in the database in the third column:
+
+    token,268872,2582728
+    token,268873,2582729
+    token,268874,2582730
+    token,268875,2582731
+    token,862448,2582732
+    sentence,14783,218784
+
 # Exporting text
 
 The task `proiel:text:export` exports texts and their annotation. The text to export is identified using the variable `ID`, which should correspond to the numeric ID of the corresponding `Source` object in the database. If no `ID` is given, all sources will be exported:
