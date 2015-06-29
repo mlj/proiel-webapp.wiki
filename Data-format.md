@@ -1,5 +1,48 @@
 **NOTE: This document is still *very* incomplete**
 
+## Hierachical organisation
+
+A text is referred to as a _source_. A source is divided into one or more _source divisions_, each source division into one or more _sentences_, and each sentence into one or more _tokens_.
+
+The term _object_ is a generic term that refers to sources, source divisions, sentences and tokens.
+
+_Precedence_ refers to the linear order of objects in the underlying text.
+
+Precedence is encoded on objects using an integer index. If an index _i_ is less than _j_, the object with index _i_ precedes the object with index _j_. The index is not guaranteed to be zero-based nor does it have to be contiguous. The following, for example, is a valid representation of precedence in a sentence
+with three tokens:
+
+  Token form  | Token precedence index
+  ----------  | ----------------------
+  Marcus      | 5
+  puellam     | 100
+  amat        | 12345678
+
+For objects that do not correspond to anything in the underlying text (e.g. _pro_ subject tokens), the index is undefined. Undefined in this context means that the index may have any integer value or a _null_ value; in either case it carries no meaning and must be ignored. The following three representations, for example, are equivalent. Although the index corresponding to the _pro_ subject has different values, the _pro_ subject in each representation has no position in the linear order in the underlying text.
+
+  Token form  | Token precedence index
+  ----------  | ----------------------
+  _pro_       | 0
+  puellam     | 100
+  amat        | 12345678
+
+  Token form  | Token precedence index
+  ----------  | ----------------------
+  _pro_       | 1000
+  puellam     | 100
+  amat        | 12345678
+
+  Token form  | Token precedence index
+  ----------  | ----------------------
+  _pro_       | _null_
+  puellam     | 100
+  amat        | 12345678
+
+## Lemmata
+
+_Variant_ is an integer or null. There is no restriction on the integer value
+of variant. The convention in the PROIEL treebank is to number lemmata with
+consecutive integer values starting with 1.
+
 ## The core attributes for tokens
 
 In the following, an attribute that may be NULL can have the value `NULL` in the SQL database, have an empty value in the XML representation or be absent altogether from the XML representation.
