@@ -18,7 +18,7 @@ bundle install
 RAILS_ENV=production bundle exec rake db:migrate
 ```
 
-Make sure to read the [change log](https://github.com/mlj/proiel-webapp/blob/1.7-branch/ChangeLog) before upgrading for an overview of user-visible changes.
+Make sure to read the [change log](https://github.com/mlj/proiel-webapp/blob/1.5-branch/ChangeLog) before upgrading for an overview of user-visible changes.
 
 For further details of each change see the commit messages in the git repository:
 
