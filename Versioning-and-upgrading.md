@@ -23,7 +23,7 @@ Make sure to read the [change log](https://github.com/mlj/proiel-webapp/blob/1.7
 For further details of each change see the commit messages in the git repository:
 
 * [Between 1.4.0 and 1.4.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.0...rel-1.4.1)
-* [Between 1.4.1 and 1.5.0](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.1)
+* [Between 1.4.1 and 1.5.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.1)
 
 ## Branches and tags in the git repository
 
