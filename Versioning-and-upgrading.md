@@ -4,6 +4,20 @@
 
 The recommended upgrade path is from one minor version to the next, e.g. from version 1.4.x to 1.5.x. We do *not* recommend upgrading directly to higher versions, e.g. from version 1.4.x to 1.6.x, as this has not been tested.
 
+Upgrade by checking out the new release from git:
+
+```shell
+git fetch origin
+git checkout rel-1.5.1
+```
+
+Then upgrade dependencies and migrate the database:
+
+```shell
+bundle install
+RAILS_ENV=production bundle exec rake db:migrate
+```
+
 Make sure to read the [change log](https://github.com/mlj/proiel-webapp/blob/1.7-branch/ChangeLog) before upgrading for an overview of user-visible changes.
 
 For further details of each change see the commit messages in the git repository:
