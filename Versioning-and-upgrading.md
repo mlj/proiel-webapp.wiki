@@ -1,4 +1,4 @@
-**The current recommended production version is [version 1.5.1](https://github.com/mlj/proiel-webapp/tree/rel-1.5.1).**
+**The current recommended production version is [version 1.5.2](https://github.com/mlj/proiel-webapp/tree/rel-1.5.2).**
 
 ## Upgrading
 
@@ -8,7 +8,7 @@ Upgrade by checking out the new release from git:
 
 ```shell
 git fetch origin
-git checkout rel-1.5.1
+git checkout rel-1.5.2
 ```
 
 Then upgrade dependencies and migrate the database:
@@ -23,8 +23,10 @@ Make sure to read the [change log](https://github.com/mlj/proiel-webapp/blob/1.7
 For further details of each change see the commit messages in the git repository:
 
 * [Between 1.4.0 and 1.4.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.0...rel-1.4.1)
-* [Between 1.4.1 and 1.5.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.1)
+* [Between 1.4.1 and 1.5.2](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.2)
 
 ## Branches and tags in the git repository
 
-Starting with version 1.5.0 the following naming system is used: Releases are tagged `rel-1.5.0`, `rel-1.5.1` and so on. Each minor version is maintained on a separate branch which is called `1.5-branch`, `1.6-branch` and so on.
+Releases are tagged `rel-1.5.0`, `rel-1.5.1` and so on in git. Each minor version is maintained on a separate branch which is called `1.5-branch`, `1.6-branch` and so on.
+
+The master branch is currently not ready for use.
