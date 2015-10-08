@@ -1,4 +1,4 @@
-# "Unable to reclaim box space" during graph rendering
+## "Unable to reclaim box space" during graph rendering
 
 If graphviz terminates during graph rendering in the following way
 
