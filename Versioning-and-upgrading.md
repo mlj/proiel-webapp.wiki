@@ -1,4 +1,4 @@
-**The current recommended production version is [version 1.5.3](https://github.com/mlj/proiel-webapp/tree/rel-1.6.0).**
+**The current recommended production version is [version 1.6.0](https://github.com/mlj/proiel-webapp/tree/rel-1.6.0).**
 
 ## Upgrading
 
