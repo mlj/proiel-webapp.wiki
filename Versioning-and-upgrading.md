@@ -1,4 +1,4 @@
-**The current recommended production version is [version 1.5.3](https://github.com/mlj/proiel-webapp/tree/rel-1.5.3).**
+**The current recommended production version is [version 1.5.3](https://github.com/mlj/proiel-webapp/tree/rel-1.6.0).**
 
 ## Upgrading
 
@@ -8,7 +8,7 @@ Upgrade by checking out the new release from git:
 
 ```shell
 git fetch origin
-git checkout rel-1.5.3
+git checkout rel-1.6.0
 ```
 
 Then upgrade dependencies and migrate the database:
@@ -24,6 +24,7 @@ For further details of each change see the commit messages in the git repository
 
 * [Between 1.4.0 and 1.4.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.0...rel-1.4.1)
 * [Between 1.4.1 and 1.5.3](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.3)
+* [Between 1.5.3 and 1.6.0](https://github.com/mlj/proiel-webapp/compare/rel-1.5.3...rel-1.6.0)
 
 ## Branches and tags in the git repository
 
