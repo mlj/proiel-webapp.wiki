@@ -25,6 +25,7 @@ For further details of each change see the commit messages in the git repository
 * [Between 1.4.0 and 1.4.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.0...rel-1.4.1)
 * [Between 1.4.1 and 1.5.3](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.3)
 * [Between 1.5.3 and 1.6.0](https://github.com/mlj/proiel-webapp/compare/rel-1.5.3...rel-1.6.0)
+* [Between 1.6.0 and 1.7.0 (unreleased)](https://github.com/mlj/proiel-webapp/compare/rel-1.6.0...1.7-branch)
 
 ## Branches and tags in the git repository
 
