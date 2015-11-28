@@ -6,7 +6,7 @@ Please see the [change log](https://github.com/mlj/proiel-webapp/blob/1.6-branch
 * [Between 1.4.1 and 1.5.3](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.3)
 * [Between 1.4.0 and 1.4.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.0...rel-1.4.1)
 
-The current testing version is [version 1.7.0](https://github.com/mlj/proiel-webapp/tree/rel-1.7.0).
+The current testing version is [version 1.7.0 (unreleased)](https://github.com/mlj/proiel-webapp/tree/1.7-branch).
 
 Please see the [change log](https://github.com/mlj/proiel-webapp/blob/1.7-branch/ChangeLog) for an overview of recent changes. For further details see the commit log:
 
