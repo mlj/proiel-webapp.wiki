@@ -1,28 +1,43 @@
 **These instructions refer to version 1.6.0 or above of the application**
 
-# Importing text
+# Importing a new text
 
-To import a text the text must be available as PROIEL XML.
-
-Converting an electronic text to PROIEL XML is usually the most time-consuming aspect of importing a new text. If the original text is pure text, the `proiel tokenize` command can produce a PROIEL XML file that can be imported directly. 
+To import a text it must be in the PROIEL XML format. If you have the text in a pure-text format with UTF-8 encoding, 
+the `proiel tokenize` command can produce a PROIEL XML file that can be imported right away: 
 
 ```
 proiel tokenize raw_text.txt > new_text.xml
 ```
 
-Before importing a text using `rake proiel:text:import`, the PROIEL XML file should be validated:
+The `proiel tokenize` command will accept any pure-text file with UTF-8 encoding but will interpret some symbols as headings and references if present:
 
+* A percentage symbol ('%') at the start of a line is interpreted as metadata variable and value.
+* A hash symbol ('#') at the start of a line is interpreted as the start of a new `div`. Any text after the hash symbol is used as the heading of the `div`.
+* A blank line represents a paragraph break.
+* A section symbol ('§') anywhere in the text indicates a reference. The reference ends when whitespace is encountered (and this whitespace is not part of the reference).
+* An at symbol ('@') anywhere in the text indicates text that cannot be annotated. The text ends when whitespace is encountered (and this whitespace is not part of the text that cannot be annotated).
+
+`proiel tokenize` tokenizes the text by assuming that any whitespace or punctuation is a token divider, and that periods, colons, semicolons, exclamation marks and question marks (but not commas) are sentence dividers.
+
+All whitespace is replaced by a single space except for line breaks (carriage return, line feed or both), which are preserved (and replaced by U+2028). This is only intended to preserve the formatting of poetry and drama. For prose line breaking within paragraphs should be removed before running `proiel tokenize`.
+
+
+If the text is more complex, you will have to find another way of converting it to PROIEL XML.
+
+Whichever method you use, it is important that the resulting PROIEL XML file is validated before it is imported:
 ```
 proiel validate new_text.xml
 ```
 
-A text on PROIEL XML format can be imported by using the following rake task:
+Once the PROIEL XML file has been validated, it can be imported:
 
 ```
 bundle exec rake proiel:text:import FILE=new_text.xml
 ```
 
-If the XML file already contains ID attributes for sentences, tokens and other objects, these will be ignored when the file is imported. It is possible to record the old and new IDs by specifying a value for `ID_MAP_FILE` upon import:
+## Importing PROIEL XML with IDs
+
+If the PROIEL XML file already contains ID attributes for sentences, tokens or other objects, these will *not* be preserved as the database engine will generate new IDs for the objects. It is possible to record the old and new IDs by specifying a value for `ID_MAP_FILE` upon import:
 
 ```
 bundle exec rake proiel:text:import FILE=new_text.xml ID_MAP_FILE=new_text.csv
