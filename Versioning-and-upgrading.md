@@ -1,16 +1,11 @@
-The current recommended production version is [version 1.6.0](https://github.com/mlj/proiel-webapp/tree/rel-1.6.0).
-
-Please see the [change log](https://github.com/mlj/proiel-webapp/blob/1.6-branch/ChangeLog) for an overview of recent changes. For further details see the commit log:
-
-* [Between 1.5.3 and 1.6.0](https://github.com/mlj/proiel-webapp/compare/rel-1.5.3...rel-1.6.0)
-* [Between 1.4.1 and 1.5.3](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.3)
-* [Between 1.4.0 and 1.4.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.0...rel-1.4.1)
-
-The current testing version is [version 1.7.0 (unreleased)](https://github.com/mlj/proiel-webapp/tree/1.7-branch).
+The current recommended production version is [version 1.7.0](https://github.com/mlj/proiel-webapp/tree/rel-1.7.0).
 
 Please see the [change log](https://github.com/mlj/proiel-webapp/blob/1.7-branch/ChangeLog) for an overview of recent changes. For further details see the commit log:
 
-* [Between 1.6.0 and 1.7.0](https://github.com/mlj/proiel-webapp/compare/rel-1.6.0...1.7-branch)
+* [Between 1.6.0 and 1.7.0](https://github.com/mlj/proiel-webapp/compare/rel-1.6.0...rel-1.7.0)
+* [Between 1.5.3 and 1.6.0](https://github.com/mlj/proiel-webapp/compare/rel-1.5.3...rel-1.6.0)
+* [Between 1.4.1 and 1.5.3](https://github.com/mlj/proiel-webapp/compare/rel-1.4.1...rel-1.5.3)
+* [Between 1.4.0 and 1.4.1](https://github.com/mlj/proiel-webapp/compare/rel-1.4.0...rel-1.4.1)
 
 ## Upgrading
 
@@ -37,4 +32,3 @@ RAILS_ENV=production bundle exec rake db:migrate
 In the git repository releases are tagged `rel-1.5.0`, `rel-1.5.1` etc. Each minor version is maintained on a separate branch which is called `1.5-branch`, `1.6-branch` etc.
 
 The master branch is currently not ready for use.
-
