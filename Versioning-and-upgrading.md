@@ -32,3 +32,12 @@ RAILS_ENV=production bundle exec rake db:migrate
 In the git repository releases are tagged `rel-1.5.0`, `rel-1.5.1` etc. Each minor version is maintained on a separate branch which is called `1.5-branch`, `1.6-branch` etc.
 
 The master branch is currently not ready for use.
+
+## Version milestones
+
+These are planned major versions and associated milestones:
+
+* 1.x: Delegate all non-annotation tasks to other components (proiel, proiel-viewer, proiel-cli).
+* 2.0: Update frameworks (Rails 5.0, modern JS libraries, Semantic UI)
+* 3.0: Replace morphological representation and tokenisation tools (online POS tagging, probabilistic FSTs, lexically aware tokenisers)
+* 4.0: Replace and unify annotation UIs (replace 'wizard' with a single-page app design)
