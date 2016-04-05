@@ -1,7 +1,8 @@
-The current recommended production version is [version 1.8.1](https://github.com/mlj/proiel-webapp/tree/rel-1.8.1).
+The current recommended production version is [version 1.9.0](https://github.com/mlj/proiel-webapp/tree/rel-1.9.0).
 
-Please see the [change log](https://github.com/mlj/proiel-webapp/blob/rel-1.8.1/ChangeLog) for an overview of recent changes. For further details see the commit log:
+Please see the [change log](https://github.com/mlj/proiel-webapp/blob/rel-1.9.0/ChangeLog) for an overview of recent changes. For further details see the commit log:
 
+* [1.8.1 to 1.9.0](https://github.com/mlj/proiel-webapp/compare/rel-1.8.1...rel-1.9.0)
 * [1.7.1 to 1.8.1](https://github.com/mlj/proiel-webapp/compare/rel-1.7.0...rel-1.8.1)
 * [1.6.0 to 1.7.1](https://github.com/mlj/proiel-webapp/compare/rel-1.6.0...rel-1.7.1)
 * [1.5.3 to 1.6.0](https://github.com/mlj/proiel-webapp/compare/rel-1.5.3...rel-1.6.0)
@@ -17,7 +18,7 @@ Start the upgrade by checking out a newer release from git:
 
 ```shell
 git fetch origin
-git checkout rel-1.8.0
+git checkout rel-1.9.0
 ```
 
 Then upgrade dependencies and migrate the database:
@@ -37,7 +38,6 @@ The master branch is currently not ready for use.
 
 These are planned major versions and associated milestones:
 
-* 1.x: Delegate all non-annotation tasks to other components (proiel, proiel-viewer, proiel-cli).
 * 2.0: Update frameworks (Rails 5.0, modern JS libraries, Semantic UI)
 * 3.0: Replace morphological representation and tokenisation tools (online POS tagging, probabilistic FSTs, lexically aware tokenisers)
 * 4.0: Replace and unify annotation UIs (replace 'wizard' with a single-page app design)
