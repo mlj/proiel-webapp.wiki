@@ -1,8 +1,8 @@
-The current recommended production version is [version 1.9.0](https://github.com/mlj/proiel-webapp/tree/rel-1.9.0).
+The current recommended production version is [version 1.9.1](https://github.com/mlj/proiel-webapp/tree/rel-1.9.1).
 
-Please see the [change log](https://github.com/mlj/proiel-webapp/blob/rel-1.9.0/ChangeLog) for an overview of recent changes. For further details see the commit log:
+Please see the [change log](https://github.com/mlj/proiel-webapp/blob/rel-1.9.1/ChangeLog) for an overview of recent changes. For further details see the commit log:
 
-* [1.8.1 to 1.9.0](https://github.com/mlj/proiel-webapp/compare/rel-1.8.1...rel-1.9.0)
+* [1.8.1 to 1.9.1](https://github.com/mlj/proiel-webapp/compare/rel-1.8.1...rel-1.9.1)
 * [1.7.1 to 1.8.1](https://github.com/mlj/proiel-webapp/compare/rel-1.7.0...rel-1.8.1)
 * [1.6.0 to 1.7.1](https://github.com/mlj/proiel-webapp/compare/rel-1.6.0...rel-1.7.1)
 * [1.5.3 to 1.6.0](https://github.com/mlj/proiel-webapp/compare/rel-1.5.3...rel-1.6.0)
@@ -18,7 +18,7 @@ Start the upgrade by checking out a newer release from git:
 
 ```shell
 git fetch origin
-git checkout rel-1.9.0
+git checkout rel-1.9.1
 ```
 
 Then upgrade dependencies and migrate the database:
