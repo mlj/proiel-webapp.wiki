@@ -144,27 +144,6 @@ Sentences from different source divisions cannot be merged for independent
 reasons so any presentation text in the `source_divisions` table is irrelevant
 when merging sentences.
 
-### Representing whitespace
-
-Whitespace in presentation text is not considered significant. If the text
-contains whitespace that should be considered significant, as is the case in
-poetry and drama, the following Unicode characters must be used:
-
-  1. For a line break, use `U+2028` (LINE SEPARATOR)
-  2. For a paragraph break, use `U+2029` (PARAGRAPH SEPARATOR)
-  3. For an indented line (in poetry, after a line break), use TODO
-  4. For a caesura (in poetry, within a line), use TODO
-
-### Rendering
-
-The principles for rendering presentation text (as HTML) are the same for all
-the relevant columns:
-
-  1. Concatenate all relevant presentation columns, `tokens.form` and any other metadata (e.g. citations with HTML markup).
-  2. Map `U+2028` (LINE SEPARATOR) to the HTML tag `<br>` and `U+2029` (PARAGRAPH SEPARATOR) to the HTML tag `<p>`.
-  3. Replace any sequence of whitespace with a single space character (ASCII 13).
-  4. Remove any whitespace from the beginning and end of the string.
-
 ## References to external data
 
 The column `foreign_ids` in the `sentences`, `tokens` and `lemmata` tables are
