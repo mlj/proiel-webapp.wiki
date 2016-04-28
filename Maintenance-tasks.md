@@ -1,4 +1,4 @@
-# Maintenance tasks
+# Maintenance tasks (proiel-webapp < 2.0)
 
 A list of all the maintenance tasks can be obtained by running the command `rake -T proiel`:
 
@@ -200,3 +200,33 @@ source_division ID or a range of IDs (e.g. 346--349). The default
 `FORMAT` is `db`, which writes the alignments to the database. Other
 formats are `csv` and `human`, which write the alignments on CSV or
 human-readable format to standard out, or to the specified `FILE`.
+
+# Maintenance tasks (proiel-webapp >= 2.0)
+
+## Inflections
+
+To manipulate pre-loaded inflections, use the following commands:
+
+```shell
+# Import inflections
+bin/proiel-webapp import inflections data.csv
+
+# Export inflections
+bin/proiel-webapp export inflections data.csv
+
+# Delete all inflections
+bin/proiel-webapp delete inflections
+```
+
+Inflections are imported and exported as CSV files. An example CSV file is shown below
+
+```csv
+LANGUAGE_TAG,FORM,LEMMA,PART_OF_SPEECH_TAG,FORM,MORPHOLOGY_TAG
+lat,volo,volo#1,V-,volo,1spia----i
+lat,vis,volo#1,V-,vis,2spia----i
+lat,vult,volo#1,V-,vult,3spia----i
+lat,volumus,volo#1,V-,volumus,1ppia----i
+lat,vultis,volo#1,V-,vultis,2ppia----i
+lat,volunt,volo#1,V-,volunt,3ppia----i
+lat,volo,volo#2,V-,volo,1spia----i
+```
