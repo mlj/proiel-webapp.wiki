@@ -69,21 +69,6 @@ The file should be validated after the export has concluded:
 proiel validate exported_text.xml
 ```
 
-# Validating PROIEL XML
-
-PROIEL XML can be validated using the command `proiel validate`:
-
-```
-proiel validate mytext.xml
-```
-
-If you wish to validate the XML yourself, you will find the relevant XML Schmea file `proiel.xsd` in the directory `public/exports` of `proiel-webapp`, which can be used with the tool `xmllint`, for example, like this:
-
-```
-xmllint --nonet --noout --path public/exports/ --schema public/exports/proiel.xsd mytext.xml
-```
-
-Note, however, that `proiel validate` performs additional integrity checks that cannot be expressed in the schema.
 
 
 
