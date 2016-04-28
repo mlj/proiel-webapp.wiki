@@ -203,22 +203,28 @@ human-readable format to standard out, or to the specified `FILE`.
 
 # Maintenance tasks (proiel-webapp >= 2.0)
 
-## Inflections
+## Simple CSV files
+
+Most of the maintenance tasks are designed for exporting, importing or deleting one type of object from the database, e.g. the notes that can be attached to tokens, sentences etc. We use comma-separated files for this. They must use UTF-8 encoding, have headers and should have UNIX-style line endings.
+
+The following sections list the relevant commands and illustrate the expected file formats for each task.
+
+### Inflections
 
 To manipulate pre-loaded inflections, use the following commands:
 
 ```shell
-# Import inflections
+# Import inflections from data.csv
 bin/proiel-webapp import inflections data.csv
 
-# Export inflections
+# Export inflections to data.csv
 bin/proiel-webapp export inflections data.csv
 
 # Delete all inflections
 bin/proiel-webapp delete inflections
 ```
 
-Inflections are imported and exported as CSV files. An example CSV file is shown below
+The file format is illustrated below
 
 ```csv
 LANGUAGE_TAG,FORM,LEMMA,PART_OF_SPEECH_TAG,FORM,MORPHOLOGY_TAG
@@ -229,4 +235,26 @@ lat,volumus,volo#1,V-,volumus,1ppia----i
 lat,vultis,volo#1,V-,vultis,2ppia----i
 lat,volunt,volo#1,V-,volunt,3ppia----i
 lat,volo,volo#2,V-,volo,1spia----i
+```
+
+## Notes
+
+To manipulate notes, use the following commands:
+
+```shell
+# Import notes from data.csv
+bin/proiel-webapp import notes data.csv
+
+# Export notes to data.csv
+bin/proiel-webapp export notes data.csv
+
+# Delete all notes
+bin/proiel-webapp delete notes
+```
+
+The file format is illustrated below
+
+```csv
+ORIGINATOR_TYPE,ORIGINATOR_ID,NOTABLE_TYPE,NOTABLE_ID,CONTENTS
+User,17,Sentence,7242,Direct speech within direct speech
 ```
