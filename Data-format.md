@@ -127,18 +127,7 @@ Sentences from different source divisions cannot be merged for independent
 reasons so any presentation text in the `source_divisions` table is irrelevant
 when merging sentences.
 
-## References to external data
-
-The column `foreign_ids` in the `sentences`, `tokens` and `lemmata` tables are
-intended for storing user-defined references to external data of any kind.
-
-The application does not enforce any particular format for the contents of
-these columns, but the recommended format is a comma-separated string of
-`key=value` pairs, e.g.
-
-    source_segment_id=T567,witness=CA
-
-### Effect of splitting and merging tokens
+## The effect on `foreign_ids` of splitting and merging tokens
 
 When a token is split, the original value of `foreign_ids` is parenthesised and `_1` is appended to the result and used as the new value for the first token. Similarly, `_2` is appended and used as the new value for the second token. Example:
 
