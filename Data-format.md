@@ -1,10 +1,6 @@
-**NOTE: This document is still *very* incomplete**
+This document describes some points of divergence between [PROIEL XML](https://github.com/proiel/proiel.github.io/blob/master/handbook/developer/proielxml.md) and the internal data format used by `proiel-webapp`.
 
 ## Hierachical organisation
-
-A text is referred to as a _source_. A source is divided into one or more _source divisions_, each source division into one or more _sentences_, and each sentence into one or more _tokens_.
-
-The term _object_ is a generic term that refers to sources, source divisions, sentences and tokens.
 
 _Precedence_ refers to the linear order of objects in the underlying text.
 
@@ -74,13 +70,6 @@ Any tokens can have any of the following attributes, which may be NULL:
 If `form` is NULL, `empty_token_sort` may not be NULL, while `presentation_before`, `presentation_after` and `foreign_ids` must be NULL.
 
 If `form` is not NULL, `empty_token_sort`must be NULL.
-
-## Language tags
-
-Columns named `language_tag` contain an ISO-639-3 (three letter) language tag.
-All tags defined in the most recent version of the ISO-639-3 standard are
-valid. See SIL's [ISO-639-3 code table](http://www.sil.org/iso639-3/codes.asp)
-for a list.
 
 ## Part of speech and morphology
 
