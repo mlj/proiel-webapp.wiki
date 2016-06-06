@@ -37,12 +37,6 @@ For objects that do not correspond to anything in the underlying text (e.g. _pro
   puellam     | 100
   amat        | 12345678
 
-## Lemmata
-
-_Variant_ is an integer or null. There is no restriction on the integer value
-of variant. The convention in the PROIEL treebank is to number lemmata with
-consecutive integer values starting with 1.
-
 ## The core attributes for tokens
 
 In the following, an attribute that may be NULL can have the value `NULL` in the SQL database, have an empty value in the XML representation or be absent altogether from the XML representation.
