@@ -30,7 +30,7 @@ RAILS_ENV=production bundle exec rake db:migrate
 
 ## Versioning
 
-In the git repository releases are tagged `rel-1.5.0`, `rel-1.5.1` etc. Each minor version is maintained on a separate branch which is called `1.5-branch`, `1.6-branch` etc.
+In the git repository releases are tagged `rel-1.9.0`, `rel-1.9.1` etc. Each minor version is maintained on a separate branch which is called `1.8-branch`, `1.9-branch` etc.
 
 The master branch is currently not ready for use.
 
