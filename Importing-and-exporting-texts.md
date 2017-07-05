@@ -1,3 +1,7 @@
+This page is no longer maintained and will be deleted when proiel-webapp 2.0 is released
+
+---
+
 **These instructions refer to version 1.6.0 or above of the application**
 
 # Importing a new text
