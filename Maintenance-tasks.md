@@ -1,3 +1,7 @@
+This page is no longer maintained and will be deleted when proiel-webapp 2.0 is released
+
+---
+
 # Maintenance tasks (proiel-webapp < 2.0)
 
 A list of all the maintenance tasks can be obtained by running the command `rake -T proiel`:
